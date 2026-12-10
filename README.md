@@ -45,6 +45,8 @@ App: **Mosquitto broker (LDAP)** (`mosquitto_ldap` v1.1.0+)
 
 Docs: [mosquitto_ldap/DOCS.md](mosquitto_ldap/DOCS.md)
 
+Lab Forgejo SoT (content sync only): [git.stadthagen.dev/dev/mosquitto-ldap](https://git.stadthagen.dev/dev/mosquitto-ldap) — see [mosquitto_ldap/README.md](mosquitto_ldap/README.md).
+
 ## go-auth feature coverage
 
 | Capability | Standalone | HA App |

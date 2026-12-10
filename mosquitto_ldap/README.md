@@ -14,6 +14,14 @@ adds optional **LDAP** plus advanced go-auth configuration.
 For Kubernetes / minilab deployments, use the standalone image
 `ghcr.io/henryhst/mosquitto-custom` instead of this app.
 
+## Forgejo lab SoT
+
+Lab content mirror (no Forgejo image build; HA images stay on GHCR):
+
+- Repo: [git.stadthagen.dev/dev/mosquitto-ldap](https://git.stadthagen.dev/dev/mosquitto-ldap)
+- Auto-sync: Forgejo Actions `sync-from-mosquitto-custom` (hourly + dispatch)
+- Manual / bootstrap (LAN): `./scripts/forgejo-sync-image-repos.sh mosquitto-ldap`
+
 [mosquitto]: https://mosquitto.org
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
